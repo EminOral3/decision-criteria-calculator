@@ -1,5 +1,7 @@
 # ⚖️ Decision Criteria Calculator
 
+**🔗 Live demo:** https://decision-criteria-calculator.streamlit.app
+
 A Python library + interactive [Streamlit](https://streamlit.io) app for **decision making under uncertainty**. Give it any payoff matrix (alternatives × states of nature) and it compares six classic decision criteria side by side:
 
 | Criterion | Risk attitude | Rule |
