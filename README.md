@@ -18,7 +18,7 @@ The app also includes an **α-sensitivity analysis** for the Hurwicz criterion: 
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/<your-username>/decision-criteria-calculator.git
+git clone https://github.com/EminOral3/decision-criteria-calculator.git
 cd decision-criteria-calculator
 pip install -r requirements.txt
 streamlit run app.py
